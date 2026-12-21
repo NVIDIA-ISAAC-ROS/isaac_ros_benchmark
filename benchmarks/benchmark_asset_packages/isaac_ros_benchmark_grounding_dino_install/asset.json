@@ -1,0 +1,10 @@
+{
+  "name": "grounding_dino",
+  "files": [
+    {
+      "path": "models/grounding_dino/grounding_dino_model.onnx",
+      "sha256": "6895acdc6b588e923f753e37b3bd18869e064256e5ecc1b2b9853e8c51125f94",
+      "url": "https://api.ngc.nvidia.com/v2/models/nvidia/tao/grounding_dino/versions/grounding_dino_swin_tiny_commercial_deployable_v1.0/files/grounding_dino_swin_tiny_commercial_deployable.onnx"
+    }
+  ]
+}

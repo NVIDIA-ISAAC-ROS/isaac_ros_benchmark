@@ -1,0 +1,15 @@
+{
+  "name": "r2b_hideaway",
+  "files": [
+    {
+      "path": "datasets/r2b_dataset/r2b_hideaway/metadata.yaml",
+      "sha256": "2a0f34aacf043c75caa5165f81931a20042ee3fa7d2ffcedda96cdc12efa8937",
+      "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/3/files/r2b_hideaway/metadata.yaml"
+    },
+    {
+      "path": "datasets/r2b_dataset/r2b_hideaway/r2b_hideaway_0.db3",
+      "sha256": "b421d58b400ece5b22f0decd146572cd07f15f6343ebbb31d3d41115b6e64602",
+      "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/3/files/r2b_hideaway/r2b_hideaway_0.db3"
+    }
+  ]
+}

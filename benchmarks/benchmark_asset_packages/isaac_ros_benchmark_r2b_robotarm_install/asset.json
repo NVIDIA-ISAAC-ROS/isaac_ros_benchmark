@@ -1,0 +1,15 @@
+{
+  "name": "r2b_robotarm",
+  "files": [
+    {
+      "path": "datasets/r2b_dataset/r2b_robotarm/metadata.yaml",
+      "sha256": "16728fa72538ea25e5f2b7b6ec3a35578a96d206844ffcafa826175a6f547b08",
+      "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2024/versions/1/files/r2b_robotarm/metadata.yaml"
+    },
+    {
+      "path": "datasets/r2b_dataset/r2b_robotarm/r2b_robotarm_0.mcap",
+      "sha256": "56e878f8eb2f14a1514c323da99e27ecb4e71de2df9fc930682e776d121693f5",
+      "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2024/versions/1/files/r2b_robotarm/r2b_robotarm_0.mcap"
+    }
+  ]
+}

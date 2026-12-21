@@ -1,0 +1,14 @@
+{
+  "name": "foundationpose_mesh",
+  "sources": {
+    "quickstart": {
+      "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/isaac_ros_foundationpose_assets/versions/4.0.0/files/quickstart.tar.gz",
+      "sha256": "8a610eaeaecec13e18aa00e4406bd9b658664fde8ac41caa0c64661392e38ad9"
+    }
+  },
+  "outputs": [
+    "configs/Mac_and_cheese_0_1/Mac_and_cheese_0_1.obj",
+    "configs/Mac_and_cheese_0_1/Mac_and_cheese_0_1.obj.mtl",
+    "configs/Mac_and_cheese_0_1/materials/textures/baked_mesh_tex0.png"
+  ]
+}

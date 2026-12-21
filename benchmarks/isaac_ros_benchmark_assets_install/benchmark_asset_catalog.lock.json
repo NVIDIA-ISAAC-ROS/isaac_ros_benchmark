@@ -1,0 +1,307 @@
+{
+  "centerpose": {
+    "files": [
+      {
+        "local_path": "config.pbtxt",
+        "path": "models/centerpose_shoe/config.pbtxt",
+        "sha256": "6fb4d4601d3b261517c72642e5522c34ae1e2e0fdb8748a5d70f7cfb22832cfc"
+      },
+      {
+        "path": "models/centerpose_shoe/centerpose_shoe.onnx",
+        "sha256": "be3f01c40048bd3bc1369ade1e7edee9e6ccb1b42c90dac0b92064baa4d9e9a7",
+        "url": "https://api.ngc.nvidia.com/v2/models/org/nvidia/team/tao/centerpose/deployable_dla34/files?redirect=true&path=shoe_DLA34.onnx"
+      }
+    ]
+  },
+  "ess": {
+    "outputs": [
+      "models/ess/ess.onnx",
+      "models/ess/light_ess.onnx",
+      "models/ess/plugins/{architecture}/ess_plugins.so"
+    ],
+    "sources": {
+      "archive": {
+        "sha256": "6c71364f958046f474825987dcc1255abead7224666406fe13f8425225974d1e",
+        "url": "https://api.ngc.nvidia.com/v2/models/nvidia/isaac/dnn_stereo_disparity/versions/4.1.0_onnx_trt10.16/files/dnn_stereo_disparity_v4.1.0_onnx_trt10.16.tar.gz"
+      }
+    }
+  },
+  "foundationpose": {
+    "files": [
+      {
+        "path": "models/foundationpose/refine_model.onnx",
+        "sha256": "06ad19f2c3598cb76733feec084d3f6802e7ff143882ec42ba368df7e38ae094",
+        "url": "https://api.ngc.nvidia.com/v2/models/nvidia/isaac/foundationpose/versions/1.0.0_onnx/files/refine_model.onnx"
+      },
+      {
+        "path": "models/foundationpose/score_model.onnx",
+        "sha256": "49a4f5f094358913670733ec31e856b96271c869f9949aa3a0361cf7cf8f0be8",
+        "url": "https://api.ngc.nvidia.com/v2/models/nvidia/isaac/foundationpose/versions/1.0.0_onnx/files/score_model.onnx"
+      }
+    ]
+  },
+  "foundationpose_mesh": {
+    "outputs": [
+      "configs/Mac_and_cheese_0_1/Mac_and_cheese_0_1.obj",
+      "configs/Mac_and_cheese_0_1/Mac_and_cheese_0_1.obj.mtl",
+      "configs/Mac_and_cheese_0_1/materials/textures/baked_mesh_tex0.png"
+    ],
+    "sources": {
+      "quickstart": {
+        "sha256": "8a610eaeaecec13e18aa00e4406bd9b658664fde8ac41caa0c64661392e38ad9",
+        "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/isaac_ros_foundationpose_assets/versions/4.0.0/files/quickstart.tar.gz"
+      }
+    }
+  },
+  "foundationstereo": {
+    "files": [
+      {
+        "path": "models/foundationstereo/foundationstereo_576x960.onnx",
+        "sha256": "bda0b10495eff5bc3dfd621ef0d235bea91bb88ca09fad05af4a77b3f463192f",
+        "url": "https://api.ngc.nvidia.com/v2/models/nvidia/tao/foundationstereo/versions/deployable_v2.0/files/deployable_foundationstereo_small_576x960_v2.0.onnx"
+      },
+      {
+        "path": "models/foundationstereo/foundationstereo_320x736.onnx",
+        "sha256": "f3106bd1c8e9c81d5d8ca74f8d21e1e8f111a84abf047f75625fd441253e7ad9",
+        "url": "https://api.ngc.nvidia.com/v2/models/nvidia/tao/foundationstereo/versions/deployable_v2.0/files/deployable_foundationstereo_small_320x736_v2.0.onnx"
+      }
+    ]
+  },
+  "grounding_dino": {
+    "files": [
+      {
+        "path": "models/grounding_dino/grounding_dino_model.onnx",
+        "sha256": "6895acdc6b588e923f753e37b3bd18869e064256e5ecc1b2b9853e8c51125f94",
+        "url": "https://api.ngc.nvidia.com/v2/models/nvidia/tao/grounding_dino/versions/grounding_dino_swin_tiny_commercial_deployable_v1.0/files/grounding_dino_swin_tiny_commercial_deployable.onnx"
+      }
+    ]
+  },
+  "ketchup": {
+    "files": [
+      {
+        "local_path": "config.pbtxt",
+        "path": "models/ketchup/config.pbtxt",
+        "sha256": "43f8fb13d9405474e2a2530e94b834c44eb92a19d097292dbf1376b24eda3768"
+      },
+      {
+        "path": "models/ketchup/ketchup.onnx",
+        "sha256": "fab42a02c2625b4be171f9b0d9b579bd2279858bac19988d04b21639ddae46f7",
+        "url": "https://media.githubusercontent.com/media/NVIDIA-ISAAC-ROS/isaac_ros_pose_estimation/89bb4cb850d67d579f65b13ec9501c4ac3203b5c/isaac_ros_dope/test/models/dope_ketchup_pol/1/model.onnx"
+      }
+    ]
+  },
+  "peoplenet": {
+    "files": [
+      {
+        "path": "models/peoplenet/resnet34_peoplenet.onnx",
+        "sha256": "a6aa31618f8476261807b5ba26b9841c684708c66a5f0be460a25a972f8ee7ad",
+        "url": "https://api.ngc.nvidia.com/v2/models/org/nvidia/team/tao/peoplenet/deployable_quantized_onnx_v2.6.3/files?redirect=true&path=resnet34_peoplenet.onnx"
+      },
+      {
+        "path": "models/peoplenet/resnet34_peoplenet_int8.txt",
+        "sha256": "387daaa61d076f7405fa0877f07701e1267a2f4a86313274ef1068921c6de4b2",
+        "url": "https://api.ngc.nvidia.com/v2/models/org/nvidia/team/tao/peoplenet/deployable_quantized_onnx_v2.6.3/files?redirect=true&path=resnet34_peoplenet_int8.txt"
+      },
+      {
+        "path": "models/peoplenet/config.pbtxt",
+        "sha256": "15e07c20dbe41133d8606dbd17654cdf3821eb35e7bdf1a77f1c27caa34b6fbd",
+        "url": "https://raw.githubusercontent.com/NVIDIA-ISAAC-ROS/isaac_ros_object_detection/release-4.5/isaac_ros_detectnet/config/peoplenet_config.pbtxt"
+      },
+      {
+        "path": "models/peoplenet/labels.txt",
+        "sha256": "4b704bf9460d3990a6579f7a61134ad275e119d69c9da4ffe2ac1c4c472bb4bf",
+        "url": "https://api.ngc.nvidia.com/v2/models/org/nvidia/team/tao/peoplenet/deployable_quantized_onnx_v2.6.3/files?redirect=true&path=labels.txt"
+      }
+    ]
+  },
+  "peoplesemsegformer": {
+    "files": [
+      {
+        "path": "models/peoplesemsegformer/peoplesemsegformer.onnx",
+        "sha256": "5a2607bd5fb40d05ad4cf7a49d4bf231c5b2b24ee724d2009f20fcc74e3c05c6",
+        "url": "https://api.ngc.nvidia.com/v2/models/org/nvidia/team/tao/peoplesemsegformer/deployable_v1.0/files?redirect=true&path=peoplesemsegformer.onnx"
+      }
+    ]
+  },
+  "peoplesemsegnet_shuffleseg": {
+    "files": [
+      {
+        "local_path": "config.pbtxt",
+        "path": "models/peoplesemsegnet_shuffleseg/config.pbtxt",
+        "sha256": "cf647b857dc68525fc8c6e88f08c7090e3e70669f0bac1b83cffff94306b1d71"
+      },
+      {
+        "path": "models/peoplesemsegnet_shuffleseg/labels.txt",
+        "sha256": "5221c79d92a0ec395708340bd1947fb5bbc5a301f6c484b1aeff105f8cf938a1",
+        "url": "https://api.ngc.nvidia.com/v2/models/nvidia/tao/peoplesemsegnet/versions/deployable_shuffleseg_unet_onnx_v1.0/files/labels.txt"
+      },
+      {
+        "path": "models/peoplesemsegnet_shuffleseg/peoplesemsegnet_shuffleseg.onnx",
+        "sha256": "657472e9f76c56a7c132f3e2756fdee2a74a2f87301b961f7c270850da6c1c1d",
+        "url": "https://api.ngc.nvidia.com/v2/models/org/nvidia/team/isaac/optimized-peoplesemseg-amr/v1.0/files?redirect=true&path=model.onnx"
+      }
+    ]
+  },
+  "r2b_compressed_image": {
+    "outputs": [
+      "datasets/h264_decoder_quickstart/quickstart.bag/metadata.yaml",
+      "datasets/h264_decoder_quickstart/quickstart.bag/h264_compressed_sample_0.db3"
+    ],
+    "sources": {
+      "quickstart": {
+        "sha256": "8497153a7df05e0560aec82d3c05e2dc4d51f2cb62c8ae7497fedf38a088a3c6",
+        "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/isaac_ros_h264_decoder_assets/versions/4.0.0/files/quickstart.tar.gz"
+      }
+    }
+  },
+  "r2b_datacenter": {
+    "files": [
+      {
+        "path": "datasets/r2b_dataset/r2b_datacenter/metadata.yaml",
+        "sha256": "7a599c00c4344c8b671cb73317bedc4a091ee03cefc9a64695047047e57a8fac",
+        "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/3/files/r2b_datacenter/metadata.yaml"
+      },
+      {
+        "path": "datasets/r2b_dataset/r2b_datacenter/r2b_datacenter_0.db3",
+        "sha256": "f07f89f76aae11b7861896480c2963788e0af0b66876249844dd745f2924d6ee",
+        "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/3/files/r2b_datacenter/r2b_datacenter_0.db3"
+      }
+    ]
+  },
+  "r2b_hallway": {
+    "files": [
+      {
+        "path": "datasets/r2b_dataset/r2b_hallway/metadata.yaml",
+        "sha256": "f366e8905883eaa82fd1b21f5dde420cd25cd6296a157e67328d523ab463a83f",
+        "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/3/files/r2b_hallway/metadata.yaml"
+      },
+      {
+        "path": "datasets/r2b_dataset/r2b_hallway/r2b_hallway_0.db3",
+        "sha256": "40393e555322673f4c8f08e3d4e74685580a65ebf169e89b3af66815d7c62ca4",
+        "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/3/files/r2b_hallway/r2b_hallway_0.db3"
+      }
+    ]
+  },
+  "r2b_hideaway": {
+    "files": [
+      {
+        "path": "datasets/r2b_dataset/r2b_hideaway/metadata.yaml",
+        "sha256": "2a0f34aacf043c75caa5165f81931a20042ee3fa7d2ffcedda96cdc12efa8937",
+        "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/3/files/r2b_hideaway/metadata.yaml"
+      },
+      {
+        "path": "datasets/r2b_dataset/r2b_hideaway/r2b_hideaway_0.db3",
+        "sha256": "b421d58b400ece5b22f0decd146572cd07f15f6343ebbb31d3d41115b6e64602",
+        "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/3/files/r2b_hideaway/r2b_hideaway_0.db3"
+      }
+    ]
+  },
+  "r2b_hope": {
+    "files": [
+      {
+        "path": "datasets/r2b_dataset/r2b_hope/metadata.yaml",
+        "sha256": "f4d56c3866ce113a0dd1b56a0a1d69185fdb6612d20f00de6d0701d70f43ebfb",
+        "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/3/files/r2b_hope/metadata.yaml"
+      },
+      {
+        "path": "datasets/r2b_dataset/r2b_hope/r2b_hope.db3",
+        "sha256": "4b6c42fda312f1e2eafab9a1aab341003288d60f437a0183ee9ad102bdd564e7",
+        "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/3/files/r2b_hope/r2b_hope.db3"
+      }
+    ]
+  },
+  "r2b_mezzanine": {
+    "files": [
+      {
+        "path": "datasets/r2b_dataset/r2b_mezzanine/metadata.yaml",
+        "sha256": "5380f13712567815512e6225f37fb06c895ec82c41a95c6b7faf0c87f78fddc6",
+        "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/3/files/r2b_mezzanine/metadata.yaml"
+      },
+      {
+        "path": "datasets/r2b_dataset/r2b_mezzanine/r2b_mezzanine_0.db3",
+        "sha256": "802b27492c7be5a228c5920cfd4f0a8dde419152ce52c94d802b859fd81186fe",
+        "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/3/files/r2b_mezzanine/r2b_mezzanine_0.db3"
+      }
+    ]
+  },
+  "r2b_robotarm": {
+    "files": [
+      {
+        "path": "datasets/r2b_dataset/r2b_robotarm/metadata.yaml",
+        "sha256": "16728fa72538ea25e5f2b7b6ec3a35578a96d206844ffcafa826175a6f547b08",
+        "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2024/versions/1/files/r2b_robotarm/metadata.yaml"
+      },
+      {
+        "path": "datasets/r2b_dataset/r2b_robotarm/r2b_robotarm_0.mcap",
+        "sha256": "56e878f8eb2f14a1514c323da99e27ecb4e71de2df9fc930682e776d121693f5",
+        "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2024/versions/1/files/r2b_robotarm/r2b_robotarm_0.mcap"
+      }
+    ]
+  },
+  "r2b_storage": {
+    "files": [
+      {
+        "path": "datasets/r2b_dataset/r2b_storage/metadata.yaml",
+        "sha256": "f35091aca7f53735ea243545fea143d7884afd866ad4ba13fd1e7bf347b2e56a",
+        "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/2/files/r2b_storage/metadata.yaml"
+      },
+      {
+        "path": "datasets/r2b_dataset/r2b_storage/r2b_storage_0.db3",
+        "sha256": "19fb481a704aed79390e6878d509d9ba4168895dce62ee91ad476e71c5ec8584",
+        "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/2/files/r2b_storage/r2b_storage_0.db3"
+      }
+    ]
+  },
+  "sdetr": {
+    "files": [
+      {
+        "path": "models/sdetr/sdetr_grasp.onnx",
+        "sha256": "8b372a7dcc9b6730633307f7dd844df39f51e6816fc3b138f45c509bd6c71653",
+        "url": "https://api.ngc.nvidia.com/v2/models/nvidia/isaac/synthetica_detr/versions/1.0.0_onnx/files/sdetr_grasp.onnx"
+      }
+    ]
+  },
+  "segment_anything": {
+    "outputs": [
+      "models/segment_anything/sam.onnx",
+      "models/segment_anything/config.pbtxt",
+      "models/segment_anything/mobile_sam.onnx"
+    ],
+    "sources": {
+      "checkpoint": {
+        "sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+        "url": "https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth"
+      },
+      "config": {
+        "local_path": "config.pbtxt",
+        "sha256": "4827645957d47e6566b4209826738f40cb92379eb9b56b51a1c90baef35c7727"
+      },
+      "mobile_sam": {
+        "sha256": "d27d793f68688ff3d9440c527e83b6d5ce948308924867552b724d962b0bd4d4",
+        "url": "https://media.githubusercontent.com/media/NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation/d323bb4c84554277c29daa97185acce2a0f7ff93/isaac_ros_segment_anything/test/model/segment_anything/1/model.onnx"
+      },
+      "sam_source": {
+        "sha256": "b693c2358e9e1c63589a322b1baa6a6dc384df0013ff455d933d9a8e23549dab",
+        "url": "https://codeload.github.com/facebookresearch/segment-anything/tar.gz/dca509fe793f601edb92606367a655c15ac00fdf"
+      }
+    }
+  },
+  "segment_anything2": {
+    "outputs": [
+      "models/triton/segment_anything2/1/model.onnx",
+      "models/triton/segment_anything2/config.pbtxt",
+      "models/triton/segment_anything2/warmup/original_size_i32.raw",
+      "models/triton/segment_anything2/warmup/permutation_i64.raw"
+    ],
+    "sources": {
+      "checkpoint": {
+        "sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "url": "https://dl.fbaipublicfiles.com/segment_anything_2/092824/sam2.1_hiera_tiny.pt"
+      },
+      "quickstart": {
+        "sha256": "2c8937d1c97030a76505c53d3c1335052010a4a3af8b977edd593c8294462654",
+        "url": "https://api.ngc.nvidia.com/v2/resources/org/nvidia/team/isaac/isaac_ros_segment_anything2_assets/4.0.1/files?redirect=true&path=quickstart.tar.gz"
+      }
+    }
+  }
+}

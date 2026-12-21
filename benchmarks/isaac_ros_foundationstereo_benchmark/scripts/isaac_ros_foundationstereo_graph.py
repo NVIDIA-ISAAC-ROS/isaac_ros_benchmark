@@ -403,19 +403,23 @@ def launch_setup(container_prefix, container_sigterm_timeout):
     return [composable_node_container]
 
 
-def generate_test_description():
-    MODELS_ROOT = os.path.join(TestIsaacROSFoundationStereoGraph.get_assets_root_path(), 'models')
-    MODEL_FILE_PATH = os.path.join(MODELS_ROOT, MODEL_FILE_NAME)
+def prepare_engine():
+    """Prepare the device-specific engine without starting the benchmark graph."""
+    models_root = os.path.join(TestIsaacROSFoundationStereoGraph.get_assets_root_path(), 'models')
+    model_file_path = os.path.join(models_root, MODEL_FILE_NAME)
 
     # Generate engine file using trtexec
     if not os.path.isfile(ENGINE_FILE_PATH):
         trtexec_args = [
-            f'--onnx={MODEL_FILE_PATH}',
+            f'--onnx={model_file_path}',
             f'--saveEngine={ENGINE_FILE_PATH}',
             '--skipInference'
         ]
         TRTConverter()(trtexec_args)
 
+
+def generate_test_description():
+    prepare_engine()
     return TestIsaacROSFoundationStereoGraph.generate_test_description_with_nsys(launch_setup)
 
 

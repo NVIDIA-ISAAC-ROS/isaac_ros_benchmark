@@ -1,0 +1,15 @@
+{
+  "name": "r2b_mezzanine",
+  "files": [
+    {
+      "path": "datasets/r2b_dataset/r2b_mezzanine/metadata.yaml",
+      "sha256": "5380f13712567815512e6225f37fb06c895ec82c41a95c6b7faf0c87f78fddc6",
+      "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/3/files/r2b_mezzanine/metadata.yaml"
+    },
+    {
+      "path": "datasets/r2b_dataset/r2b_mezzanine/r2b_mezzanine_0.db3",
+      "sha256": "802b27492c7be5a228c5920cfd4f0a8dde419152ce52c94d802b859fd81186fe",
+      "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/3/files/r2b_mezzanine/r2b_mezzanine_0.db3"
+    }
+  ]
+}

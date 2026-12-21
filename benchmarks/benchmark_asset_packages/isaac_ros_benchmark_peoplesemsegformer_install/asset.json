@@ -1,0 +1,10 @@
+{
+  "name": "peoplesemsegformer",
+  "files": [
+    {
+      "path": "models/peoplesemsegformer/peoplesemsegformer.onnx",
+      "sha256": "5a2607bd5fb40d05ad4cf7a49d4bf231c5b2b24ee724d2009f20fcc74e3c05c6",
+      "url": "https://api.ngc.nvidia.com/v2/models/org/nvidia/team/tao/peoplesemsegformer/deployable_v1.0/files?redirect=true&path=peoplesemsegformer.onnx"
+    }
+  ]
+}

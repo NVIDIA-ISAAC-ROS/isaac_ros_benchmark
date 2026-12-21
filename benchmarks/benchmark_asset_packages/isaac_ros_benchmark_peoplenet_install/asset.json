@@ -1,0 +1,25 @@
+{
+  "name": "peoplenet",
+  "files": [
+    {
+      "path": "models/peoplenet/resnet34_peoplenet.onnx",
+      "sha256": "a6aa31618f8476261807b5ba26b9841c684708c66a5f0be460a25a972f8ee7ad",
+      "url": "https://api.ngc.nvidia.com/v2/models/org/nvidia/team/tao/peoplenet/deployable_quantized_onnx_v2.6.3/files?redirect=true&path=resnet34_peoplenet.onnx"
+    },
+    {
+      "path": "models/peoplenet/resnet34_peoplenet_int8.txt",
+      "sha256": "387daaa61d076f7405fa0877f07701e1267a2f4a86313274ef1068921c6de4b2",
+      "url": "https://api.ngc.nvidia.com/v2/models/org/nvidia/team/tao/peoplenet/deployable_quantized_onnx_v2.6.3/files?redirect=true&path=resnet34_peoplenet_int8.txt"
+    },
+    {
+      "path": "models/peoplenet/config.pbtxt",
+      "sha256": "15e07c20dbe41133d8606dbd17654cdf3821eb35e7bdf1a77f1c27caa34b6fbd",
+      "url": "https://raw.githubusercontent.com/NVIDIA-ISAAC-ROS/isaac_ros_object_detection/release-4.5/isaac_ros_detectnet/config/peoplenet_config.pbtxt"
+    },
+    {
+      "path": "models/peoplenet/labels.txt",
+      "sha256": "4b704bf9460d3990a6579f7a61134ad275e119d69c9da4ffe2ac1c4c472bb4bf",
+      "url": "https://api.ngc.nvidia.com/v2/models/org/nvidia/team/tao/peoplenet/deployable_quantized_onnx_v2.6.3/files?redirect=true&path=labels.txt"
+    }
+  ]
+}

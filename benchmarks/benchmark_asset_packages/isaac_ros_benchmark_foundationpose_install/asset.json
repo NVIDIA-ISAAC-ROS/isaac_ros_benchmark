@@ -1,0 +1,15 @@
+{
+  "name": "foundationpose",
+  "files": [
+    {
+      "path": "models/foundationpose/refine_model.onnx",
+      "sha256": "06ad19f2c3598cb76733feec084d3f6802e7ff143882ec42ba368df7e38ae094",
+      "url": "https://api.ngc.nvidia.com/v2/models/nvidia/isaac/foundationpose/versions/1.0.0_onnx/files/refine_model.onnx"
+    },
+    {
+      "path": "models/foundationpose/score_model.onnx",
+      "sha256": "49a4f5f094358913670733ec31e856b96271c869f9949aa3a0361cf7cf8f0be8",
+      "url": "https://api.ngc.nvidia.com/v2/models/nvidia/isaac/foundationpose/versions/1.0.0_onnx/files/score_model.onnx"
+    }
+  ]
+}

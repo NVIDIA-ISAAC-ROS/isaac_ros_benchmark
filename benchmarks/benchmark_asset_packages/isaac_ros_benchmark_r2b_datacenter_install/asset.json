@@ -1,0 +1,15 @@
+{
+  "name": "r2b_datacenter",
+  "files": [
+    {
+      "path": "datasets/r2b_dataset/r2b_datacenter/metadata.yaml",
+      "sha256": "7a599c00c4344c8b671cb73317bedc4a091ee03cefc9a64695047047e57a8fac",
+      "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/3/files/r2b_datacenter/metadata.yaml"
+    },
+    {
+      "path": "datasets/r2b_dataset/r2b_datacenter/r2b_datacenter_0.db3",
+      "sha256": "f07f89f76aae11b7861896480c2963788e0af0b66876249844dd745f2924d6ee",
+      "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/3/files/r2b_datacenter/r2b_datacenter_0.db3"
+    }
+  ]
+}

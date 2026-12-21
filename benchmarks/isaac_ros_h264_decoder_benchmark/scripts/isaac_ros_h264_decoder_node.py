@@ -27,17 +27,17 @@ Required:
 - Packages:
     - isaac_ros_h264_decoder
 - Datasets:
-    - assets/datasets/r2b_dataset/r2b_compressed_image
+    - assets/datasets/h264_decoder_quickstart/quickstart.bag
 """
 
 from launch_ros.actions import ComposableNodeContainer
 from launch_ros.descriptions import ComposableNode
 
-from ros2_benchmark import ImageResolution
+from ros2_benchmark import Resolution
 from ros2_benchmark import ROS2BenchmarkConfig, ROS2BenchmarkTest
 
-IMAGE_RESOLUTION = ImageResolution.FULL_HD
-ROSBAG_PATH = 'datasets/r2b_dataset/r2b_compressed_image'
+IMAGE_RESOLUTION = Resolution(1920, 1200)
+ROSBAG_PATH = 'datasets/h264_decoder_quickstart/quickstart.bag'
 
 
 def launch_setup(container_prefix, container_sigterm_timeout):
@@ -57,7 +57,7 @@ def launch_setup(container_prefix, container_sigterm_timeout):
         namespace=TestIsaacROSDecoderNode.generate_namespace(),
         package='ros2_benchmark',
         plugin='ros2_benchmark::DataLoaderNode',
-        remappings=[('hawk_0_left_h264_image', 'buffer/compressed_image')]
+        remappings=[('left/image_compressed', 'buffer/compressed_image')]
     )
 
     playback_node = ComposableNode(

@@ -1,0 +1,278 @@
+{
+  "isaac_ros_1f_2l_ess_depth_30hz_graph.py": {
+    "assets": [
+      "ess",
+      "r2b_hideaway"
+    ],
+    "package": "isaac_ros_ess_benchmark"
+  },
+  "isaac_ros_1f_2lt_ess_depth_30hz_graph.py": {
+    "assets": [
+      "ess",
+      "r2b_hideaway"
+    ],
+    "package": "isaac_ros_ess_benchmark"
+  },
+  "isaac_ros_1f_3l_ess_depth_30hz_graph.py": {
+    "assets": [
+      "ess",
+      "r2b_hideaway"
+    ],
+    "package": "isaac_ros_ess_benchmark"
+  },
+  "isaac_ros_1f_3lt_ess_depth_30hz_graph.py": {
+    "assets": [
+      "ess",
+      "r2b_hideaway"
+    ],
+    "package": "isaac_ros_ess_benchmark"
+  },
+  "isaac_ros_apriltag_graph.py": {
+    "assets": [
+      "r2b_storage"
+    ],
+    "package": "isaac_ros_apriltag_benchmark"
+  },
+  "isaac_ros_apriltag_node.py": {
+    "assets": [
+      "r2b_storage"
+    ],
+    "package": "isaac_ros_apriltag_benchmark"
+  },
+  "isaac_ros_centerpose_graph.py": {
+    "assets": [
+      "centerpose",
+      "r2b_storage"
+    ],
+    "package": "isaac_ros_centerpose_benchmark"
+  },
+  "isaac_ros_detectnet_graph.py": {
+    "assets": [
+      "peoplenet",
+      "r2b_hallway"
+    ],
+    "package": "isaac_ros_detectnet_benchmark"
+  },
+  "isaac_ros_disparity_graph.py": {
+    "assets": [
+      "r2b_datacenter"
+    ],
+    "package": "isaac_ros_stereo_image_proc_benchmark"
+  },
+  "isaac_ros_disparity_node.py": {
+    "assets": [
+      "r2b_datacenter"
+    ],
+    "package": "isaac_ros_stereo_image_proc_benchmark"
+  },
+  "isaac_ros_dnn_image_encoder_node.py": {
+    "assets": [
+      "r2b_hallway"
+    ],
+    "package": "isaac_ros_dnn_image_encoder_benchmark"
+  },
+  "isaac_ros_dope_graph.py": {
+    "assets": [
+      "ketchup",
+      "r2b_hope"
+    ],
+    "package": "isaac_ros_dope_benchmark"
+  },
+  "isaac_ros_ess_depth_30hz_graph.py": {
+    "assets": [
+      "ess",
+      "r2b_hideaway"
+    ],
+    "package": "isaac_ros_ess_benchmark"
+  },
+  "isaac_ros_ess_depth_graph.py": {
+    "assets": [
+      "ess",
+      "r2b_hideaway"
+    ],
+    "package": "isaac_ros_ess_benchmark"
+  },
+  "isaac_ros_ess_graph.py": {
+    "assets": [
+      "ess",
+      "r2b_hideaway"
+    ],
+    "package": "isaac_ros_ess_benchmark"
+  },
+  "isaac_ros_foundationpose_node.py": {
+    "assets": [
+      "foundationpose",
+      "foundationpose_mesh",
+      "r2b_robotarm",
+      "sdetr"
+    ],
+    "package": "isaac_ros_foundationpose_benchmark"
+  },
+  "isaac_ros_foundationpose_tracking_node.py": {
+    "assets": [
+      "ess",
+      "foundationpose",
+      "foundationpose_mesh",
+      "r2b_robotarm",
+      "sdetr"
+    ],
+    "package": "isaac_ros_foundationpose_benchmark"
+  },
+  "isaac_ros_foundationstereo_graph.py": {
+    "assets": [
+      "foundationstereo",
+      "r2b_hideaway"
+    ],
+    "package": "isaac_ros_foundationstereo_benchmark"
+  },
+  "isaac_ros_foundationstereo_low_res_graph.py": {
+    "assets": [
+      "foundationstereo",
+      "r2b_hideaway"
+    ],
+    "package": "isaac_ros_foundationstereo_benchmark"
+  },
+  "isaac_ros_grid_localizer_node.py": {
+    "assets": [
+      "r2b_storage"
+    ],
+    "package": "isaac_ros_occupancy_grid_localizer_benchmark"
+  },
+  "isaac_ros_grounding_dino_graph.py": {
+    "assets": [
+      "grounding_dino",
+      "r2b_robotarm"
+    ],
+    "package": "isaac_ros_grounding_dino_benchmark"
+  },
+  "isaac_ros_h264_decoder_node.py": {
+    "assets": [
+      "r2b_compressed_image"
+    ],
+    "package": "isaac_ros_h264_decoder_benchmark"
+  },
+  "isaac_ros_h264_encoder_iframe_node.py": {
+    "assets": [
+      "r2b_mezzanine"
+    ],
+    "package": "isaac_ros_h264_encoder_benchmark"
+  },
+  "isaac_ros_h264_encoder_pframe_node.py": {
+    "assets": [
+      "r2b_mezzanine"
+    ],
+    "package": "isaac_ros_h264_encoder_benchmark"
+  },
+  "isaac_ros_light_ess_depth_30hz_graph.py": {
+    "assets": [
+      "ess",
+      "r2b_hideaway"
+    ],
+    "package": "isaac_ros_ess_benchmark"
+  },
+  "isaac_ros_light_ess_depth_graph.py": {
+    "assets": [
+      "ess",
+      "r2b_hideaway"
+    ],
+    "package": "isaac_ros_ess_benchmark"
+  },
+  "isaac_ros_light_ess_graph.py": {
+    "assets": [
+      "ess",
+      "r2b_hideaway"
+    ],
+    "package": "isaac_ros_ess_benchmark"
+  },
+  "isaac_ros_light_throttled_ess_depth_30hz_graph.py": {
+    "assets": [
+      "ess",
+      "r2b_hideaway"
+    ],
+    "package": "isaac_ros_ess_benchmark"
+  },
+  "isaac_ros_mobile_segment_anything_graph.py": {
+    "assets": [
+      "r2b_robotarm",
+      "sdetr",
+      "segment_anything"
+    ],
+    "package": "isaac_ros_segment_anything_benchmark"
+  },
+  "isaac_ros_rectify_node.py": {
+    "assets": [
+      "r2b_storage"
+    ],
+    "package": "isaac_ros_image_proc_benchmark"
+  },
+  "isaac_ros_resize_rgb8_1920x1200_to_960x576_node.py": {
+    "assets": [
+      "r2b_storage"
+    ],
+    "package": "isaac_ros_image_proc_benchmark"
+  },
+  "isaac_ros_rtdetr_graph.py": {
+    "assets": [
+      "r2b_robotarm",
+      "sdetr"
+    ],
+    "package": "isaac_ros_rtdetr_benchmark"
+  },
+  "isaac_ros_segformer_graph.py": {
+    "assets": [
+      "peoplesemsegformer",
+      "r2b_hallway"
+    ],
+    "package": "isaac_ros_segformer_benchmark"
+  },
+  "isaac_ros_segment_anything2_graph.py": {
+    "assets": [
+      "r2b_robotarm",
+      "segment_anything2"
+    ],
+    "package": "isaac_ros_segment_anything2_benchmark"
+  },
+  "isaac_ros_segment_anything_graph.py": {
+    "assets": [
+      "r2b_robotarm",
+      "sdetr",
+      "segment_anything"
+    ],
+    "package": "isaac_ros_segment_anything_benchmark"
+  },
+  "isaac_ros_tensor_rt_dope_node.py": {
+    "assets": [
+      "ketchup",
+      "r2b_hope"
+    ],
+    "package": "isaac_ros_tensor_rt_benchmark"
+  },
+  "isaac_ros_tensor_rt_ps_node.py": {
+    "assets": [
+      "peoplesemsegnet_shuffleseg",
+      "r2b_hallway"
+    ],
+    "package": "isaac_ros_tensor_rt_benchmark"
+  },
+  "isaac_ros_triton_dope_node.py": {
+    "assets": [
+      "ketchup",
+      "r2b_hope"
+    ],
+    "package": "isaac_ros_triton_benchmark"
+  },
+  "isaac_ros_triton_ps_node.py": {
+    "assets": [
+      "peoplesemsegnet_shuffleseg",
+      "r2b_hallway"
+    ],
+    "package": "isaac_ros_triton_benchmark"
+  },
+  "isaac_ros_unet_graph.py": {
+    "assets": [
+      "peoplesemsegnet_shuffleseg",
+      "r2b_hallway"
+    ],
+    "package": "isaac_ros_unet_benchmark"
+  }
+}

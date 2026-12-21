@@ -1,0 +1,20 @@
+{
+  "name": "peoplesemsegnet_shuffleseg",
+  "files": [
+    {
+      "path": "models/peoplesemsegnet_shuffleseg/config.pbtxt",
+      "sha256": "cf647b857dc68525fc8c6e88f08c7090e3e70669f0bac1b83cffff94306b1d71",
+      "local_path": "config.pbtxt"
+    },
+    {
+      "path": "models/peoplesemsegnet_shuffleseg/labels.txt",
+      "sha256": "5221c79d92a0ec395708340bd1947fb5bbc5a301f6c484b1aeff105f8cf938a1",
+      "url": "https://api.ngc.nvidia.com/v2/models/nvidia/tao/peoplesemsegnet/versions/deployable_shuffleseg_unet_onnx_v1.0/files/labels.txt"
+    },
+    {
+      "path": "models/peoplesemsegnet_shuffleseg/peoplesemsegnet_shuffleseg.onnx",
+      "sha256": "657472e9f76c56a7c132f3e2756fdee2a74a2f87301b961f7c270850da6c1c1d",
+      "url": "https://api.ngc.nvidia.com/v2/models/org/nvidia/team/isaac/optimized-peoplesemseg-amr/v1.0/files?redirect=true&path=model.onnx"
+    }
+  ]
+}
