@@ -1,0 +1,26 @@
+{
+  "name": "segment_anything",
+  "sources": {
+    "checkpoint": {
+      "url": "https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth",
+      "sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912"
+    },
+    "sam_source": {
+      "url": "https://codeload.github.com/facebookresearch/segment-anything/tar.gz/dca509fe793f601edb92606367a655c15ac00fdf",
+      "sha256": "b693c2358e9e1c63589a322b1baa6a6dc384df0013ff455d933d9a8e23549dab"
+    },
+    "config": {
+      "local_path": "config.pbtxt",
+      "sha256": "4827645957d47e6566b4209826738f40cb92379eb9b56b51a1c90baef35c7727"
+    },
+    "mobile_sam": {
+      "url": "https://media.githubusercontent.com/media/NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation/d323bb4c84554277c29daa97185acce2a0f7ff93/isaac_ros_segment_anything/test/model/segment_anything/1/model.onnx",
+      "sha256": "d27d793f68688ff3d9440c527e83b6d5ce948308924867552b724d962b0bd4d4"
+    }
+  },
+  "outputs": [
+    "models/segment_anything/sam.onnx",
+    "models/segment_anything/config.pbtxt",
+    "models/segment_anything/mobile_sam.onnx"
+  ]
+}

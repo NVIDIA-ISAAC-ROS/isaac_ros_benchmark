@@ -1,0 +1,13 @@
+{
+  "name": "r2b_compressed_image",
+  "sources": {
+    "quickstart": {
+      "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/isaac_ros_h264_decoder_assets/versions/4.0.0/files/quickstart.tar.gz",
+      "sha256": "8497153a7df05e0560aec82d3c05e2dc4d51f2cb62c8ae7497fedf38a088a3c6"
+    }
+  },
+  "outputs": [
+    "datasets/h264_decoder_quickstart/quickstart.bag/metadata.yaml",
+    "datasets/h264_decoder_quickstart/quickstart.bag/h264_compressed_sample_0.db3"
+  ]
+}

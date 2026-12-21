@@ -64,11 +64,16 @@ set_target_properties(buffer_monitor_node PROPERTIES
 
 # Install Python executables
 install(PROGRAMS
+  ../scripts/benchmark_catalog.py
   DESTINATION lib/${PROJECT_NAME}
 )
+install(FILES ../benchmark_catalog.json DESTINATION share/${PROJECT_NAME}/catalog)
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
+  find_package(Python3 REQUIRED COMPONENTS Interpreter)
+  add_test(NAME benchmark_catalog
+    COMMAND ${Python3_EXECUTABLE} "${CMAKE_CURRENT_SOURCE_DIR}/../scripts/test_benchmark_catalog.py")
 
   # Ignore copyright notices since we use custom NVIDIA Isaac ROS Software License
   set(ament_cmake_copyright_FOUND TRUE)

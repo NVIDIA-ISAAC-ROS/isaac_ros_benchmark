@@ -34,10 +34,10 @@ def launch_setup(container_prefix, container_sigterm_timeout):
     TestPlanner.diffiulty_mode = DifficultyMode.MEDIUM.value
     TestPlanner.robot_group_name = RobotGroup.FRANKA.value
 
-    moveit2_tutorials_dir = os.path.join(
-        get_package_share_directory('moveit2_tutorials'), 'launch')
+    franka_moveit_config_dir = os.path.join(
+        get_package_share_directory('moveit_resources_panda_moveit_config'), 'launch')
     ompl_move_group_launch = IncludeLaunchDescription(
-        PythonLaunchDescriptionSource([moveit2_tutorials_dir, '/demo.launch.py'])
+        PythonLaunchDescriptionSource([franka_moveit_config_dir, '/demo.launch.py'])
     )
 
     return [ompl_move_group_launch]

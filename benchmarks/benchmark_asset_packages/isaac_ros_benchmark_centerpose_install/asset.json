@@ -1,0 +1,15 @@
+{
+  "name": "centerpose",
+  "files": [
+    {
+      "path": "models/centerpose_shoe/config.pbtxt",
+      "sha256": "6fb4d4601d3b261517c72642e5522c34ae1e2e0fdb8748a5d70f7cfb22832cfc",
+      "local_path": "config.pbtxt"
+    },
+    {
+      "path": "models/centerpose_shoe/centerpose_shoe.onnx",
+      "sha256": "be3f01c40048bd3bc1369ade1e7edee9e6ccb1b42c90dac0b92064baa4d9e9a7",
+      "url": "https://api.ngc.nvidia.com/v2/models/org/nvidia/team/tao/centerpose/deployable_dla34/files?redirect=true&path=shoe_DLA34.onnx"
+    }
+  ]
+}

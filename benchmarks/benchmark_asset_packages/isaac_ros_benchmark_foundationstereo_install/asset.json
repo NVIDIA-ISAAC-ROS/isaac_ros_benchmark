@@ -1,0 +1,15 @@
+{
+  "name": "foundationstereo",
+  "files": [
+    {
+      "path": "models/foundationstereo/foundationstereo_576x960.onnx",
+      "sha256": "bda0b10495eff5bc3dfd621ef0d235bea91bb88ca09fad05af4a77b3f463192f",
+      "url": "https://api.ngc.nvidia.com/v2/models/nvidia/tao/foundationstereo/versions/deployable_v2.0/files/deployable_foundationstereo_small_576x960_v2.0.onnx"
+    },
+    {
+      "path": "models/foundationstereo/foundationstereo_320x736.onnx",
+      "sha256": "f3106bd1c8e9c81d5d8ca74f8d21e1e8f111a84abf047f75625fd441253e7ad9",
+      "url": "https://api.ngc.nvidia.com/v2/models/nvidia/tao/foundationstereo/versions/deployable_v2.0/files/deployable_foundationstereo_small_320x736_v2.0.onnx"
+    }
+  ]
+}

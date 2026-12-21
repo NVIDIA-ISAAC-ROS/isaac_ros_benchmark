@@ -1,0 +1,15 @@
+{
+  "name": "ketchup",
+  "files": [
+    {
+      "path": "models/ketchup/config.pbtxt",
+      "sha256": "43f8fb13d9405474e2a2530e94b834c44eb92a19d097292dbf1376b24eda3768",
+      "local_path": "config.pbtxt"
+    },
+    {
+      "path": "models/ketchup/ketchup.onnx",
+      "sha256": "fab42a02c2625b4be171f9b0d9b579bd2279858bac19988d04b21639ddae46f7",
+      "url": "https://media.githubusercontent.com/media/NVIDIA-ISAAC-ROS/isaac_ros_pose_estimation/89bb4cb850d67d579f65b13ec9501c4ac3203b5c/isaac_ros_dope/test/models/dope_ketchup_pol/1/model.onnx"
+    }
+  ]
+}

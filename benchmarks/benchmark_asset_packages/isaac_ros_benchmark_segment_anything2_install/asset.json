@@ -1,0 +1,19 @@
+{
+  "name": "segment_anything2",
+  "sources": {
+    "checkpoint": {
+      "sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+      "url": "https://dl.fbaipublicfiles.com/segment_anything_2/092824/sam2.1_hiera_tiny.pt"
+    },
+    "quickstart": {
+      "sha256": "2c8937d1c97030a76505c53d3c1335052010a4a3af8b977edd593c8294462654",
+      "url": "https://api.ngc.nvidia.com/v2/resources/org/nvidia/team/isaac/isaac_ros_segment_anything2_assets/4.0.1/files?redirect=true&path=quickstart.tar.gz"
+    }
+  },
+  "outputs": [
+    "models/triton/segment_anything2/1/model.onnx",
+    "models/triton/segment_anything2/config.pbtxt",
+    "models/triton/segment_anything2/warmup/original_size_i32.raw",
+    "models/triton/segment_anything2/warmup/permutation_i64.raw"
+  ]
+}

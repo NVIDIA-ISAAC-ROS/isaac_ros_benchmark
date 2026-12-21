@@ -49,8 +49,6 @@ def launch_setup(container_prefix, container_sigterm_timeout):
         package='isaac_ros_h264_encoder',
         plugin='nvidia::isaac_ros::h264_encoder::EncoderNode',
         parameters=[{
-                'input_width': IMAGE_RESOLUTION['width'],
-                'input_height': IMAGE_RESOLUTION['height'],
                 'config': 'iframe_cqp',
         }])
 

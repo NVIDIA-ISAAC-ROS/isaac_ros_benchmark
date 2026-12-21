@@ -1,0 +1,14 @@
+{
+  "name": "ess",
+  "sources": {
+    "archive": {
+      "sha256": "6c71364f958046f474825987dcc1255abead7224666406fe13f8425225974d1e",
+      "url": "https://api.ngc.nvidia.com/v2/models/nvidia/isaac/dnn_stereo_disparity/versions/4.1.0_onnx_trt10.16/files/dnn_stereo_disparity_v4.1.0_onnx_trt10.16.tar.gz"
+    }
+  },
+  "outputs": [
+    "models/ess/ess.onnx",
+    "models/ess/light_ess.onnx",
+    "models/ess/plugins/{architecture}/ess_plugins.so"
+  ]
+}

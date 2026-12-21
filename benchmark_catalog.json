@@ -1,0 +1,74 @@
+{
+  "benchmarks": [
+    "isaac_ros_1f_2l_ess_depth_30hz_graph",
+    "isaac_ros_1f_2lt_ess_depth_30hz_graph",
+    "isaac_ros_1f_3l_ess_depth_30hz_graph",
+    "isaac_ros_1f_3lt_ess_depth_30hz_graph",
+    "isaac_ros_apriltag_graph",
+    "isaac_ros_apriltag_node",
+    "isaac_ros_centerpose_graph",
+    "isaac_ros_detectnet_graph",
+    "isaac_ros_disparity_graph",
+    "isaac_ros_disparity_node",
+    "isaac_ros_dnn_image_encoder_node",
+    "isaac_ros_dope_graph",
+    "isaac_ros_ess_depth_30hz_graph",
+    "isaac_ros_ess_depth_graph",
+    "isaac_ros_ess_graph",
+    "isaac_ros_foundationpose_node",
+    "isaac_ros_foundationpose_tracking_node",
+    "isaac_ros_foundationstereo_graph",
+    "isaac_ros_foundationstereo_low_res_graph",
+    "isaac_ros_grid_localizer_node",
+    "isaac_ros_grounding_dino_graph",
+    "isaac_ros_h264_decoder_node",
+    "isaac_ros_h264_encoder_iframe_node",
+    "isaac_ros_h264_encoder_pframe_node",
+    "isaac_ros_light_ess_depth_30hz_graph",
+    "isaac_ros_light_ess_depth_graph",
+    "isaac_ros_light_ess_graph",
+    "isaac_ros_light_throttled_ess_depth_30hz_graph",
+    "isaac_ros_mobile_segment_anything_graph",
+    "isaac_ros_rectify_node",
+    "isaac_ros_resize_rgb8_1920x1200_to_960x576_node",
+    "isaac_ros_rtdetr_graph",
+    "isaac_ros_segformer_graph",
+    "isaac_ros_segment_anything2_graph",
+    "isaac_ros_segment_anything_graph",
+    "isaac_ros_tensor_rt_dope_node",
+    "isaac_ros_tensor_rt_ps_node",
+    "isaac_ros_triton_dope_node",
+    "isaac_ros_triton_ps_node",
+    "isaac_ros_unet_graph"
+  ],
+  "platforms": {
+    "agx_thor": "AGX Thor T5000",
+    "thor-t4000": "AGX Thor T4000",
+    "agx_orin": "AGX Orin 64GB",
+    "orin_nx": "Orin NX Super 16GB",
+    "orin_nano": "Orin Nano Super 8GB",
+    "dgx_spark": "DGX Spark",
+    "x86-5090": "x86 with RTX 5090",
+    "x86-rtx5070": "x86 with RTX 5070"
+  },
+  "exclusions": {
+    "orin_nx": {
+      "isaac_ros_foundationstereo_graph": "The 576x960 FP32 engine build exceeds board memory.",
+      "isaac_ros_foundationstereo_low_res_graph": "The 320x736 engine build exceeds board memory.",
+      "isaac_ros_segment_anything_graph": "The FP32 SAM ViT-B encoder exceeds board memory."
+    },
+    "orin_nano": {
+      "isaac_ros_foundationpose_node": "The score-engine build exceeds board memory.",
+      "isaac_ros_foundationpose_tracking_node": "The score-engine build exceeds board memory.",
+      "isaac_ros_foundationstereo_graph": "The 576x960 FP32 engine build exceeds board memory.",
+      "isaac_ros_foundationstereo_low_res_graph": "The 320x736 engine build exceeds board memory.",
+      "isaac_ros_h264_encoder_iframe_node": "Orin Nano has no hardware NVENC encoder.",
+      "isaac_ros_h264_encoder_pframe_node": "Orin Nano has no hardware NVENC encoder.",
+      "isaac_ros_segment_anything2_graph": "The FP32 SAM2 encoder exceeds board memory.",
+      "isaac_ros_segment_anything_graph": "The FP32 SAM ViT-B encoder exceeds board memory."
+    },
+    "x86-rtx5070": {
+      "isaac_ros_foundationstereo_graph": "The 576x960 FP32 engine build exceeds GPU memory."
+    }
+  }
+}

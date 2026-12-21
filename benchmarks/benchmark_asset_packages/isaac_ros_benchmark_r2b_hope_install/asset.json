@@ -1,0 +1,15 @@
+{
+  "name": "r2b_hope",
+  "files": [
+    {
+      "path": "datasets/r2b_dataset/r2b_hope/metadata.yaml",
+      "sha256": "f4d56c3866ce113a0dd1b56a0a1d69185fdb6612d20f00de6d0701d70f43ebfb",
+      "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/3/files/r2b_hope/metadata.yaml"
+    },
+    {
+      "path": "datasets/r2b_dataset/r2b_hope/r2b_hope.db3",
+      "sha256": "4b6c42fda312f1e2eafab9a1aab341003288d60f437a0183ee9ad102bdd564e7",
+      "url": "https://api.ngc.nvidia.com/v2/resources/nvidia/isaac/r2bdataset2023/versions/3/files/r2b_hope/r2b_hope.db3"
+    }
+  ]
+}

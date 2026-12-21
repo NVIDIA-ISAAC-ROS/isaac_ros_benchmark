@@ -1,0 +1,10 @@
+{
+  "name": "sdetr",
+  "files": [
+    {
+      "path": "models/sdetr/sdetr_grasp.onnx",
+      "sha256": "8b372a7dcc9b6730633307f7dd844df39f51e6816fc3b138f45c509bd6c71653",
+      "url": "https://api.ngc.nvidia.com/v2/models/nvidia/isaac/synthetica_detr/versions/1.0.0_onnx/files/sdetr_grasp.onnx"
+    }
+  ]
+}
